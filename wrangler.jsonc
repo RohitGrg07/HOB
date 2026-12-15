@@ -1,0 +1,13 @@
+{
+  "name": "house-of-bamboo",
+  "main": "dist/standalone/index.mjs",
+  "compatibility_date": "2026-12-15",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "house-of-bamboo-prod",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}

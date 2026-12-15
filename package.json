@@ -1,0 +1,9 @@
+{
+  "name": "house-of-bamboo",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --experimental-sqlite web/local.mjs",
+    "build:frontend": "node build-frontend.mjs"
+  }
+}

@@ -1,0 +1,9 @@
+dist/
+web/*.sqlite3*
+__pycache__/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+.vercel/
+node_modules/

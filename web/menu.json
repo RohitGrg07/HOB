@@ -1,0 +1,674 @@
+[
+  {
+    "id": "bamboo-peri-peri-fries",
+    "name": "Peri Peri Fries",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 260,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-peanut-masala",
+    "name": "Peanut Masala",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 230,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-crispy-chilli-potato",
+    "name": "Crispy Chilli Potato",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 290,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-crispy-chilli-baby-corn",
+    "name": "Crispy Chilli Baby Corn",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 230,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-honey-chilli-potato",
+    "name": "Honey Chilli Potato",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 230,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-crispy-corn",
+    "name": "Crispy Corn",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-onion-pakoda-8-pieces",
+    "name": "Onion Pakoda [8 Pieces]",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 180,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-paneer-pakoda-8-pieces",
+    "name": "Paneer Pakoda [8 Pieces]",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 210,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chilli-paneer",
+    "name": "Chilli Paneer",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 230,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-mushroom-chilli",
+    "name": "Mushroom Chilli",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": 230,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-aloo-dum",
+    "name": "Aloo Dum",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-laphing-dry",
+    "name": "Laphing Dry",
+    "category": "Starters",
+    "section": "Veg starters",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-chilli",
+    "name": "Pork Chilli",
+    "category": "Starters",
+    "section": "Pork starters",
+    "price": 290,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-dry-fry-with-salad",
+    "name": "Pork Dry Fry with Salad",
+    "category": "Starters",
+    "section": "Pork starters",
+    "price": 300,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-crunchy",
+    "name": "Pork Crunchy",
+    "category": "Starters",
+    "section": "Pork starters",
+    "price": 300,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-chilli",
+    "name": "Chicken Chilli",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": 290,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-hot-n-spicy-chicken-wings",
+    "name": "Hot N Spicy Chicken Wings",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": 330,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-peri-peri-wings",
+    "name": "Peri Peri Wings",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-barbecue-wings",
+    "name": "Barbecue Wings",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": 330,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-korean-spicy-wings",
+    "name": "Korean Spicy Wings",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-dry-fry",
+    "name": "Chicken Dry Fry",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": 300,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-crunchy",
+    "name": "Chicken Crunchy",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": 300,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-meatball",
+    "name": "Chicken Meatball",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": 300,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-cold-meat-with-salad",
+    "name": "Chicken Cold Meat with Salad",
+    "category": "Starters",
+    "section": "Chicken starters",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-momos-8-pieces",
+    "name": "Pork Momos [8 Pieces]",
+    "category": "Momos",
+    "price": 180,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-fried-pork-momos-8-pieces",
+    "name": "Fried Pork Momos [8 Pieces]",
+    "category": "Momos",
+    "price": 200,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-momos-chilli-8-pieces",
+    "name": "Pork Momos Chilli [8 Pieces]",
+    "category": "Momos",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-momos-8-pieces",
+    "name": "Veg Momos [8 Pieces]",
+    "category": "Momos",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-thukpa",
+    "name": "Veg Thukpa",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 150,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-thukpa",
+    "name": "Chicken Thukpa",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-thukpa",
+    "name": "Pork Thukpa",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-mix-thukpa",
+    "name": "Mix Thukpa",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-thenthuk-maida",
+    "name": "Veg Thenthuk Maida",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 150,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-thenthuk-atta",
+    "name": "Veg Thenthuk Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 150,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-thenthuk-maida-atta",
+    "name": "Chicken Thenthuk Maida/Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-thenthuk-maida-atta",
+    "name": "Pork Thenthuk Maida/Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-mix-thenthuk-maida-atta",
+    "name": "Mix Thenthuk Maida/Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-kauri-maida-atta",
+    "name": "Veg Kauri Maida/Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 150,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-kauri-maida-atta",
+    "name": "Chicken Kauri Maida/Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-kauri-maida-atta",
+    "name": "Pork Kauri Maida/Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-mix-kauri-maida-atta",
+    "name": "Mix Kauri Maida/Atta",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-wonton-6-pieces",
+    "name": "Veg Wonton [6 Pieces]",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 150,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-wonton-6-pieces",
+    "name": "Pork Wonton [6 Pieces]",
+    "category": "Tibetan",
+    "section": "Soupy",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-taipo-1-piece",
+    "name": "Pork Taipo [1 Piece]",
+    "category": "Tibetan",
+    "section": "Ting momos",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-shaphaley",
+    "name": "Chicken Shaphaley",
+    "category": "Tibetan",
+    "section": "Ting momos",
+    "price": 210,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-shaphalay",
+    "name": "Pork Shaphalay",
+    "category": "Tibetan",
+    "section": "Ting momos",
+    "price": 210,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-ting-momos-2-pieces-with-chicken-shapta",
+    "name": "Ting Momos [2 Pieces] with Chicken Shapta",
+    "category": "Tibetan",
+    "section": "Ting momos",
+    "price": 230,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-ting-momos-2-pieces-with-pork-shapta",
+    "name": "Ting Momos [2 Pieces] with Pork Shapta",
+    "category": "Tibetan",
+    "section": "Ting momos",
+    "price": 230,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-ting-momos-2-pieces-with-aloo-dum",
+    "name": "Ting Momos [2 Pieces] with Aloo Dum",
+    "category": "Tibetan",
+    "section": "Ting momos",
+    "price": 190,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-ting-momos-1-piece",
+    "name": "Ting Momos [1 Piece]",
+    "category": "Tibetan",
+    "section": "Ting momos",
+    "price": 40,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-bao-buns-3-pieces",
+    "name": "Veg Bao Buns [3 Pieces]",
+    "category": "Bao Bun",
+    "price": 280,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-bao-bun-3-pieces",
+    "name": "Chicken Bao Bun [3 Pieces]",
+    "category": "Bao Bun",
+    "price": 330,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-bao-buns-3-pieces",
+    "name": "Pork Bao Buns [3 Pieces]",
+    "category": "Bao Bun",
+    "price": 330,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-chinese-curry",
+    "name": "Veg Chinese Curry",
+    "category": "Main Course",
+    "section": "Veg main course",
+    "price": 180,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-indian-curry",
+    "name": "Veg Indian Curry",
+    "category": "Main Course",
+    "section": "Veg main course",
+    "price": 180,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-chinese-curry",
+    "name": "Chicken Chinese Curry",
+    "category": "Main Course",
+    "section": "Non-veg main course",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-indian-curry",
+    "name": "Chicken Indian Curry",
+    "category": "Main Course",
+    "section": "Non-veg main course",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-chinese-curry",
+    "name": "Pork Chinese Curry",
+    "category": "Main Course",
+    "section": "Non-veg main course",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-indian-curry",
+    "name": "Pork Indian Curry",
+    "category": "Main Course",
+    "section": "Non-veg main course",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-steamed-rice",
+    "name": "Steamed Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": 100,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-fried-rice",
+    "name": "Veg Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": 170,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-fried-rice",
+    "name": "Pork Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-prawns-fried-rice",
+    "name": "Prawns Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-mix-fried-rice",
+    "name": "Mix Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": 240,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-double-decker-veg-fried-rice",
+    "name": "Double Decker Veg Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-double-decker-chicken-fried-rice",
+    "name": "Double Decker Chicken Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": 290,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-double-decker-pork-fried-rice",
+    "name": "Double Decker Pork Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": 290,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-double-decker-prawns-fried-rice",
+    "name": "Double Decker Prawns Fried Rice",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-fried-rice-with-pork-sausage",
+    "name": "Fried Rice with Pork Sausage",
+    "category": "Fried Rice and Noodles",
+    "section": "Fried rice",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-egg-chowmein",
+    "name": "Egg Chowmein",
+    "category": "Fried Rice and Noodles",
+    "section": "Noodles",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-chowmein",
+    "name": "Veg Chowmein",
+    "category": "Fried Rice and Noodles",
+    "section": "Noodles",
+    "price": 170,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-chowmein",
+    "name": "Chicken Chowmein",
+    "category": "Fried Rice and Noodles",
+    "section": "Noodles",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-pork-chowmein",
+    "name": "Pork Chowmein",
+    "category": "Fried Rice and Noodles",
+    "section": "Noodles",
+    "price": 220,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-prawns-chowmein",
+    "name": "Prawns Chowmein",
+    "category": "Fried Rice and Noodles",
+    "section": "Noodles",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-mix-chowmein",
+    "name": "Mix Chowmein",
+    "category": "Fried Rice and Noodles",
+    "section": "Noodles",
+    "price": 240,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chowmein-with-pork-sausage",
+    "name": "Chowmein with Pork Sausage",
+    "category": "Fried Rice and Noodles",
+    "section": "Noodles",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-veg-chinese-rice-bowl",
+    "name": "Veg Chinese Rice Bowl",
+    "category": "Bowls",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chicken-chinese-rice-bowl",
+    "name": "Chicken Chinese Rice Bowl",
+    "category": "Bowls",
+    "price": 320,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-chinese-rice-bowl",
+    "name": "Chinese Rice Bowl",
+    "category": "Bowls",
+    "price": 320,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-hungry-tibetan-bowl-veg",
+    "name": "Hungry Tibetan Bowl Veg",
+    "category": "Bowls",
+    "price": null,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-hungry-tibetan-bowl-chicken",
+    "name": "Hungry Tibetan Bowl Chicken",
+    "category": "Bowls",
+    "price": 300,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-hungry-tibetan-bowl-pork",
+    "name": "Hungry Tibetan Bowl Pork",
+    "category": "Bowls",
+    "price": 300,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-house-of-bamboo-special-veg-combo",
+    "name": "House Of Bamboo Special Veg Combo",
+    "category": "Combos",
+    "price": 360,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-house-of-bamboo-special-chicken-combo",
+    "name": "House Of Bamboo Special Chicken Combo",
+    "category": "Combos",
+    "price": 430,
+    "source": "house-of-bamboo"
+  },
+  {
+    "id": "bamboo-house-of-bamboo-special-pork-combo",
+    "name": "House Of Bamboo Special Pork Combo",
+    "category": "Combos",
+    "price": 430,
+    "source": "house-of-bamboo"
+  }
+]
