@@ -71,7 +71,7 @@ const assets = {
     "/style.css":["text/css; charset=utf-8",read("./style.css")],
 };
 const port = Number(process.env.PORT || 8000);
-const host = process.env.TABLEFIRE_HOST || "127.0.0.1";
+const host = process.env.TABLEFIRE_HOST || (process.env.RAILWAY_ENVIRONMENT_ID ? "0.0.0.0" : "127.0.0.1");
 createServer(async (input,output)=>{
     try {
         const options = {method:input.method,headers:input.headers};
