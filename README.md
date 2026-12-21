@@ -4,6 +4,14 @@ The customer menu is at `/table/1` through `/table/6`. Scan a table code, enter 
 
 The separate staff dashboard at `/staff` has a floor plan and kitchen tickets. Staff sign in, select a table to filter the queue, and update each order's status. Completing a meal moves its ticket to Recent orders. Staff can remove one recent ticket or clear the list for the selected table. Customer bill links remain usable. Use **Edit order** on an active ticket to change quantities, remove or add dishes, or cancel an empty order. The bill total is recalculated from saved menu prices. The bell on the customer menu and bill sends a table-specific waiter call. Staff can accept the call and mark it handled. Customers see the updates while staff have the dashboard open.
 
+##VIDEO
+
+
+
+https://github.com/user-attachments/assets/2804d7c8-818a-436e-b8f5-89b541ebb7ef
+
+
+
 ## Run it locally
 
 Use Node.js 22 or later and run `node --experimental-sqlite web/local.mjs`. The terminal prints the admin access key and local address. Set `TABLEFIRE_STAFF_KEY` for a persistent admin key, or `TABLEFIRE_DB` to reuse an existing SQLite database.
