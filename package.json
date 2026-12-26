@@ -4,6 +4,7 @@
   "engines": { "node": "22.x" },
   "scripts": {
     "start": "node --experimental-sqlite web/local.mjs",
-    "build:frontend": "node build-frontend.mjs"
+    "build:frontend": "node build-frontend.mjs",
+    "test": "node --experimental-sqlite --test tests/*.test.mjs"
   }
 }
