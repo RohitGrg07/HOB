@@ -43,3 +43,18 @@ This folder contains source and migrations. The backend starts with an empty dat
 2. Set TABLEFIRE_HOST to 0.0.0.0 and TABLEFIRE_DB to /data/tablefire.sqlite3. Set TABLEFIRE_STAFF_KEY to a private staff key and TABLEFIRE_PUBLIC_ORIGIN to your public HTTPS frontend origin. Railway supplies PORT.
 3. Generate a Railway public domain. In vercel.json, replace REPLACE-WITH-RAILWAY-HOST with that hostname. Import the same source in Vercel and select Other as the framework.
 4. Open the Vercel domain and test /table/1, /staff, waiter calls, and bill payment. Generate production QR codes from the root page. Table-QR-Current-Site contains QR images for the previous hosted domain.
+
+## Automated tests and continuous integration
+
+From the repository root, use Node.js 22.x and run:
+
+```sh
+npm test
+npm run build:frontend
+```
+
+The API integration suite (`tests/api.test.mjs`) launches the real Node backend on a loopback-only port, creates a fresh temporary SQLite database, runs the existing migrations, and uses a randomly generated staff access key and synthetic orders. It shuts down the server and removes its temporary data after testing.
+
+The suite covers table/menu access, server-calculated order totals, input validation, checkout idempotency, quantity changes and revision conflicts, cancellation, staff authentication and logout, kitchen status transitions, bill access, waiter requests, and invalid cross-origin writes. It does not contact the production restaurant, initiate payments, or test browser rendering.
+
+The HOB CI workflow runs the tests and frontend build on Node.js 22 when changes are pushed to main, when a pull request is opened or updated, and when manually triggered.
