@@ -54,7 +54,7 @@ Build the frontend with:
 npm run build:frontend
 ```
 
-The existing package.json has start and build:frontend scripts. Check package.json before using any other npm command.
+The existing package.json has start, build:frontend and test scripts. Check package.json before using any other npm command.
 
 ## Environment configuration
 
@@ -84,7 +84,7 @@ Never hardcode or commit actual credentials, staff keys, customer details, payme
 
 ## Testing and verification
 
-No automated test script was listed in the inspected package.json. Do not claim an automated test suite has passed unless it exists and was executed.
+Run `npm test` to execute the API integration suite in `tests/api.test.mjs`. It starts the real backend on loopback with a temporary SQLite database and a randomly generated test key. The HOB CI workflow runs the suite and frontend build on Node.js 22. Do not claim tests passed unless they were executed successfully.
 
 Before reporting changes complete:
 
